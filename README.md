@@ -13,4 +13,4 @@
 
 <h2 align="center">Katkı animasyonu</h2>
 
-<img src="./assets/contribution-snake.svg" width="100%" alt="GitHub katkı karelerini toplayan pastel mor yılan animasyonu">
+<img src="./assets/contribution-snake-purple.svg" width="100%" alt="GitHub katkı karelerini toplayan pastel mor yılan animasyonu">
