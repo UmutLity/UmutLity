@@ -11,6 +11,4 @@
   <img alt="HTML" src="https://img.shields.io/badge/HTML-241b33?style=flat-square&amp;logo=html5&amp;logoColor=DFC7FF">
 </p>
 
-<h2 align="center">Katkı animasyonu</h2>
-
-<img src="./assets/contribution-snake-purple.svg" width="100%" alt="GitHub katkı karelerini toplayan pastel mor yılan animasyonu">
+<img src="./assets/lity-purple-banner.png" width="100%" alt="Mor metalik LITY bannerı">
