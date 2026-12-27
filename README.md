@@ -10,3 +10,7 @@
   <img alt="CSS" src="https://img.shields.io/badge/CSS-241b33?style=flat-square&amp;logo=css&amp;logoColor=DFC7FF">
   <img alt="HTML" src="https://img.shields.io/badge/HTML-241b33?style=flat-square&amp;logo=html5&amp;logoColor=DFC7FF">
 </p>
+
+<h2 align="center">Katkı animasyonu</h2>
+
+<img src="./assets/contribution-snake.svg" width="100%" alt="GitHub katkı karelerini toplayan pastel mor yılan animasyonu">
